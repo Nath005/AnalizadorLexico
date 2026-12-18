@@ -1,0 +1,57 @@
+PROYECTO: ANALIZADOR LÉXICO EN JAVA (PHP)
+AUTOR: NATHALIE ENRÍQUEZ 
+AÑO: 2026
+--------------------------------------------------------------------
+
+INSTRUCCIONES PARA EJECUTAR EL PROGRAMA
+
+
+REQUISITO PREVIO:
+
+- Tener instalado Apache NetBeans IDE 24 o superior.
+
+
+EJECUCIÓN EN APACHE NETBEANS: 
+
+- Abrir Apache NetBeans y cargar el proyecto AnalizadorLexico.
+- Verificar que se encuentren los archivos php que se quieren analizar dentro de esa carpeta dist.
+- Ejecutar el proyecto con "RUN".
+- Revisar el resultado en la ventana de salida, ahí se muestra la ejecución y el mensaje "BUILD SUCCESSFUL", junto con la información de los archivos php analizados.
+- Al finalizar el análisis, se crea un archivo con el nombre original del php seguido de "-errores.log", donde se pueden revisar los errores encontrados.
+
+*NOTA:
+Si al ejecutar el proyecto desde Apache NetBeans no se realiza ninguna acción o marca error de ruta, por favor hacer lo siguiente:
+1. Hacer clic derecho sobre el proyecto y seleccionar "Properties".
+2. En el menú de la izquierda, ir a la categoría "Run".
+3. En el campo "Working Directory", colocar la ruta de la carpeta "dist" del proyecto y presionar "OK".
+
+
+EJECUCIÓN DESDE LA CONSOLA CMD:
+
+- Ubicarse en la carpeta "dist" que se encuentra dentro de la carpeta "AnalizadorLexico".
+- Verificar que se encuentren los archivos php que se quieren analizar dentro de esa carpeta dist.
+- Ir a la barra de direcciones de la carpeta y borrar lo que hay, para luego  digitar "cmd" y luego darle ENTER.
+- Cuando abre la consola digitar el siguiente comando: java -jar AnalizadorLexico.jar y luego darle ENTER.
+- Se muestra el resultado del análisis de esta manera: 
+
+Archivo analizado: prueba.php
+Registro generado: prueba-errores.log
+Errores encontrados: 0
+
+
+- Se crea un archivo con el nombre original del php seguido de "-errores.log", en la misma carpeta donde se encuentran los archivos analizados.
+
+
+FUNCIÓN DEL ANALIZADOR:
+
+Lee los archivos php y revisa su contenido en tres partes:
+
+- El analizador léxico identifica los elementos del código como variables, palabras y números.
+- El analizador sintáctico comprueba que While, If, Else y Echo estén escritos correctamente.
+-El analizador semántico revisa que las variables se asignen antes de ser utilizadas.
+
+Y al terminar, se muestra el resultado en consola y genera el archivo .log con los errores encontrados.
+
+
+
+
